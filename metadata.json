@@ -1,0 +1,6 @@
+{
+  "name": "Digilab by Haltev",
+  "description": "Software house & digital product engineering studio building reliable mobile apps, web platforms, operational dashboards, and AI solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
